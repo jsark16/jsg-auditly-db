@@ -2877,5 +2877,18 @@
     "metadata": {
       "byEmail": "grace@jeansimon-group.com"
     }
+  },
+  {
+    "id": "settings:updated:invoice-branding:saveLogo:2026-11-30T23:39:41.368Z",
+    "at": "2026-11-30T23:39:41.368Z",
+    "actor": "Grace",
+    "entity": "settings",
+    "entityId": "invoice-branding:saveLogo",
+    "action": "updated",
+    "summary": "Invoice logo updated",
+    "source": "admin",
+    "metadata": {
+      "byEmail": "grace@jeansimon-group.com"
+    }
   }
 ]
