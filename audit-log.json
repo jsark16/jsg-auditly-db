@@ -2851,5 +2851,18 @@
     "metadata": {
       "byEmail": "grace@jeansimon-group.com"
     }
+  },
+  {
+    "id": "settings:updated:invoice-branding:removeLogo:2026-11-30T23:39:16.711Z",
+    "at": "2026-11-30T23:39:16.711Z",
+    "actor": "Grace",
+    "entity": "settings",
+    "entityId": "invoice-branding:removeLogo",
+    "action": "updated",
+    "summary": "Invoice logo removed",
+    "source": "admin",
+    "metadata": {
+      "byEmail": "grace@jeansimon-group.com"
+    }
   }
 ]
