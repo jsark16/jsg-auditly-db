@@ -186,5 +186,15 @@
     "debit": 0,
     "credit": 1700,
     "source": "invoice-payment"
+  },
+  {
+    "date": "2026-11-29",
+    "type": "Earnings",
+    "entity": "Invoice Payment",
+    "clientName": "Benders Enterprise LLC",
+    "category": "Income",
+    "description": "PMT-0004 · Invoice JSG-007 → Wise Account · PARTIAL ($200.00 remaining)",
+    "amountRaw": "$1,000.00",
+    "month": "November"
   }
 ]
