@@ -72,5 +72,27 @@
         "at": "2026-11-26T00:39:36.074Z"
       }
     ]
+  },
+  {
+    "id": "pmt_1796329453245_0znjp",
+    "paymentNumber": "PMT-0004",
+    "invoiceId": "JSG-007",
+    "invoiceNumber": "JSG-007",
+    "customerName": "Benders Enterprise LLC",
+    "amount": 1000,
+    "paymentDate": "2026-11-29",
+    "method": "Wise",
+    "notes": "",
+    "createdAt": "2026-12-03T20:24:13.245Z",
+    "depositTo": "Wise Account",
+    "status": "active",
+    "audit": [
+      {
+        "action": "created",
+        "by": "Grace",
+        "byEmail": "grace@jeansimon-group.com",
+        "at": "2026-12-03T20:24:13.245Z"
+      }
+    ]
   }
 ]
