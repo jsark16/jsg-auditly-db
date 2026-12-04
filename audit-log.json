@@ -2917,5 +2917,18 @@
     "metadata": {
       "reference": "DEMO-wise-4477-1-0"
     }
+  },
+  {
+    "id": "bank-txn:BT-DEMO-wise-4477-1-1|2026-11-18|2087.59:imported:2026-12-03T20:33:46.485Z",
+    "at": "2026-12-03T20:33:46.485Z",
+    "actor": "grace@jeansimon-group.com",
+    "entity": "bank-txn",
+    "entityId": "BT-DEMO-wise-4477-1-1|2026-11-18|2087.59",
+    "action": "imported",
+    "summary": "Bank txn DEMO-wise-4477-1-1 imported",
+    "source": "bank-transactions",
+    "metadata": {
+      "reference": "DEMO-wise-4477-1-1"
+    }
   }
 ]
