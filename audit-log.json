@@ -3008,5 +3008,18 @@
     "metadata": {
       "reference": "DEMO-business-bank-8821-1-2"
     }
+  },
+  {
+    "id": "bank-txn:BT-DEMO-business-bank-8821-1-3|2026-11-07|-618.83:imported:2026-12-03T20:33:46.485Z",
+    "at": "2026-12-03T20:33:46.485Z",
+    "actor": "grace@jeansimon-group.com",
+    "entity": "bank-txn",
+    "entityId": "BT-DEMO-business-bank-8821-1-3|2026-11-07|-618.83",
+    "action": "imported",
+    "summary": "Bank txn DEMO-business-bank-8821-1-3 imported",
+    "source": "bank-transactions",
+    "metadata": {
+      "reference": "DEMO-business-bank-8821-1-3"
+    }
   }
 ]
