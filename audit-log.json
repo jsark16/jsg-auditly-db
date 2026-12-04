@@ -2890,5 +2890,19 @@
     "metadata": {
       "byEmail": "grace@jeansimon-group.com"
     }
+  },
+  {
+    "id": "payment:pmt_1796329453245_0znjp:created:2026-12-03T20:24:13.245Z",
+    "at": "2026-12-03T20:24:13.245Z",
+    "actor": "Grace",
+    "entity": "payment",
+    "entityId": "pmt_1796329453245_0znjp",
+    "action": "created",
+    "summary": "Payment PMT-0004 for Benders Enterprise LLC created",
+    "source": "payments",
+    "metadata": {
+      "paymentNumber": "PMT-0004",
+      "byEmail": "grace@jeansimon-group.com"
+    }
   }
 ]
