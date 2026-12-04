@@ -2904,5 +2904,18 @@
       "paymentNumber": "PMT-0004",
       "byEmail": "grace@jeansimon-group.com"
     }
+  },
+  {
+    "id": "bank-txn:BT-DEMO-wise-4477-1-0|2026-11-18|-700.68:imported:2026-12-03T20:33:46.485Z",
+    "at": "2026-12-03T20:33:46.485Z",
+    "actor": "grace@jeansimon-group.com",
+    "entity": "bank-txn",
+    "entityId": "BT-DEMO-wise-4477-1-0|2026-11-18|-700.68",
+    "action": "imported",
+    "summary": "Bank txn DEMO-wise-4477-1-0 imported",
+    "source": "bank-transactions",
+    "metadata": {
+      "reference": "DEMO-wise-4477-1-0"
+    }
   }
 ]
