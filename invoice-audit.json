@@ -98,14 +98,43 @@
         "at": "2026-11-25T12:37:50.580Z",
         "byEmail": "grace@jeansimon-group.com",
         "source": "invoices"
+      },
+      {
+        "action": "observed-change",
+        "by": "",
+        "at": "2026-12-05T06:00:42.544Z",
+        "changes": [
+          {
+            "field": "total",
+            "from": "$50.00",
+            "to": "$400.00"
+          },
+          {
+            "field": "client",
+            "from": "John Rojas",
+            "to": "Thiago Araujo"
+          },
+          {
+            "field": "date",
+            "from": "11/25/2026",
+            "to": "12/04/2026"
+          },
+          {
+            "field": "dueDate",
+            "from": "11/25/2026",
+            "to": "01/11/2027"
+          }
+        ],
+        "note": "External change detected during audit reconciliation; actor and exact time are not attributable.",
+        "source": "invoice-drift"
       }
     ],
     "lastSeen": {
       "status": "UNPAID",
-      "total": "$50.00",
-      "client": "John Rojas",
-      "date": "11/25/2026",
-      "dueDate": "11/25/2026"
+      "total": "$400.00",
+      "client": "Thiago Araujo",
+      "date": "12/04/2026",
+      "dueDate": "01/11/2027"
     },
     "deleted": true
   }
