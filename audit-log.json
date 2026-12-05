@@ -3060,5 +3060,41 @@
     "metadata": {
       "reference": "DEMO-wise-4477-1-5"
     }
+  },
+  {
+    "id": "invoice:JSG-0010:observed-change:2026-12-05T06:00:42.544Z",
+    "at": "2026-12-05T06:00:42.544Z",
+    "actor": "",
+    "entity": "invoice",
+    "entityId": "JSG-0010",
+    "action": "observed-change",
+    "summary": "Invoice JSG-0010 observed-change",
+    "source": "invoice-drift",
+    "metadata": {
+      "invoiceNumber": "JSG-0010",
+      "changes": [
+        {
+          "field": "total",
+          "from": "$50.00",
+          "to": "$400.00"
+        },
+        {
+          "field": "client",
+          "from": "John Rojas",
+          "to": "Thiago Araujo"
+        },
+        {
+          "field": "date",
+          "from": "11/25/2026",
+          "to": "12/04/2026"
+        },
+        {
+          "field": "dueDate",
+          "from": "11/25/2026",
+          "to": "01/11/2027"
+        }
+      ],
+      "note": "External change detected during audit reconciliation; actor and exact time are not attributable."
+    }
   }
 ]
