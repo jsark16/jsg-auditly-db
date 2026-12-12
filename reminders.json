@@ -48,11 +48,13 @@
       "tag": "overdue",
       "message": "Bill 001 from Zoom Subscription ($200.00) is 52 days overdue — was due 2026-10-21.",
       "link": "/bills?focus=bill_1792533182290_9cqux",
-      "status": "active",
+      "status": "resolved",
       "createdAt": "2026-11-18T03:15:45.435Z",
       "readBy": [
         "grace@jeansimon-group.com"
-      ]
+      ],
+      "resolvedAt": "2026-12-12T19:03:47.784Z",
+      "resolvedReason": "record_closed"
     },
     {
       "key": "invoice:JSG-0010:due",
